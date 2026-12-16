@@ -1,0 +1,6 @@
+{
+  "name": "Malabar SMP | Java & Bedrock",
+  "description": "MALABAR SMP • BEDROCK & JAVA — play.malabarsmp.cyou:7003",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
