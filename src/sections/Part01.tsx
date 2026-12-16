@@ -1,4 +1,5 @@
 import {useEffect, useRef, useState} from 'react';
+import serverConfig from '../../server-config.json';
 
 export default function Part01() {
   const [noticeText, setNoticeText] = useState('IP copied!');
@@ -38,11 +39,11 @@ export default function Part01() {
   };
 
   const copyIP = () => {
-    void copyText('play.malabarsmp.cyou', 'IP copied!');
+    void copyText(serverConfig.ip, 'IP copied!');
   };
 
   const copyPort = () => {
-    void copyText('7003', 'Port copied!');
+    void copyText(serverConfig.port, 'Port copied!');
   };
 
   return (
@@ -50,28 +51,29 @@ export default function Part01() {
       <main className="hero">
         <img
           className="logo"
-          src="https://www.malabarsmp.cyou/minecraft_title.png"
-          alt="Malabar SMP"
+          src="/src/assets/images/tiagoverse_smp_logo_yellow.png"
+          alt={serverConfig.serverName}
+          referrerPolicy="no-referrer"
         />
-        <p className="subtitle">MALABAR SMP • BEDROCK &amp; JAVA</p>
+        <p className="subtitle">{serverConfig.subtitle}</p>
         <section className="server-card">
           <div className="card-header">
             <div className="status">
-              <span /> SERVER ONLINE
+              <span /> {serverConfig.status}
             </div>
-            <div className="editions-badge">BEDROCK &amp; JAVA</div>
+            <div className="editions-badge">{serverConfig.editionsBadge}</div>
           </div>
           <div className="ip-row">
             <div>
               <div className="label">SERVER IP</div>
-              <div className="ip">play.malabarsmp.cyou</div>
+              <div className="ip">{serverConfig.ip}</div>
             </div>
             <button onClick={copyIP}>COPY IP</button>
           </div>
           <div className="port">
             <div>
               <div className="label">PORT</div>
-              <div className="port-num">7003</div>
+              <div className="port-num">{serverConfig.port}</div>
             </div>
             <button onClick={copyPort}>COPY PORT</button>
           </div>
@@ -80,10 +82,10 @@ export default function Part01() {
           </div>
           <div className="discord-row">
             <a
-              href="https://discord.gg/yM8WH5kdwn"
+              href={serverConfig.discordUrl}
               rel="noopener noreferrer"
               className="discord-btn"
-              aria-label="Join Malabar SMP Discord"
+              aria-label={`Join ${serverConfig.serverName} Discord`}
             >
               <svg
                 className="discord-icon"
@@ -98,14 +100,12 @@ export default function Part01() {
             </a>
           </div>
         </section>
-        <p className="join">
-          Bedrock &amp; Java • Open Minecraft → Multiplayer / Servers → Add Server
-        </p>
+        <p className="join">{serverConfig.joinInstructions}</p>
       </main>
       <footer>
-        © 2026 MALABAR SMP • Bedrock &amp; Java •{' '}
+        {serverConfig.footerText} •{' '}
         <a
-          href="https://discord.gg/yM8WH5kdwn"
+          href={serverConfig.discordUrl}
           rel="noopener noreferrer"
           className="footer-link"
         >
