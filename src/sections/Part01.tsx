@@ -142,7 +142,7 @@ export default function Part01() {
       <main className="hero">
         <img
           className="logo"
-          src="/src/assets/images/tiagoverse_smp_logo_yellow.png"
+          src="/src/assets/images/tiagoverse_smp_logo_yellow_clean.png"
           alt={serverConfig.serverName}
           referrerPolicy="no-referrer"
         />
