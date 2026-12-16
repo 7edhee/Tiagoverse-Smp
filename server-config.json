@@ -6,6 +6,22 @@
   "ip": "play.malabarsmp.cyou",
   "port": "7003",
   "discordUrl": "https://discord.gg/yM8WH5kdwn",
+  "buttons": [
+    {
+      "label": "JOIN OUR DISCORD",
+      "url": "https://discord.gg/yM8WH5kdwn",
+      "icon": "discord",
+      "color": "#5865F2",
+      "textColor": "#ffffff"
+    },
+    {
+      "label": "FOLLOW ON INSTAGRAM",
+      "url": "https://www.instagram.com/",
+      "icon": "instagram",
+      "color": "linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%)",
+      "textColor": "#ffffff"
+    }
+  ],
   "joinInstructions": "Bedrock & Java • Open Minecraft → Multiplayer / Servers → Add Server",
   "footerText": "© 2026 TIAGOVERSE SMP • Bedrock & Java"
 }
